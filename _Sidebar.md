@@ -1,0 +1,23 @@
+## Ekole Pastorale
+
+- [Home](Home.md)
+- [Getting Started](Getting-Started.md)
+- [Architecture](Architecture.md)
+- [Curriculum](Curriculum.md)
+- [Editorial Principles](Editorial-Principles.md)
+
+### Developer reference
+
+- [Kristal Framework v11](Kristal-Framework-v11.md)
+- [Arketypes ARK-20 / ARK-21](Arketypes-ARK-20-and-ARK-21.md)
+- [Authoring and Projection](Authoring-and-Projection.md)
+- [Catho Reference Integration](Catho-Reference-Integration.md)
+- [Testing and Validation](Testing-and-Validation.md)
+
+### Operations
+
+- [Governance and Safeguarding](Governance-and-Safeguarding.md)
+- [Troubleshooting](Troubleshooting.md)
+- [Contributing](Contributing.md)
+- [Publish this Wiki](Publishing-the-GitHub-Wiki.md)
+- [Glossary](Glossary.md)
