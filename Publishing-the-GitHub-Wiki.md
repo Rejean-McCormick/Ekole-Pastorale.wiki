@@ -1,5 +1,7 @@
 # Publishing the GitHub Wiki
 
+> **December 7, 2026 update:** Version 0.4 (content baseline 0.3) remains a non-approved local prototype. Branch 06 adds reproducible candidate-state verification, not a school release. See [Content Pack Qualification](Content-Pack-Qualification). Dated evidence below retains its original scope.
+
 The Markdown pages in this repository's `wiki/` directory are **source files** for a GitHub Wiki. Merely committing `wiki/` to the main repository **does not automatically publish them** to the Wiki tab. GitHub Wikis use a **separate Git repository**.
 
 ## Before you publish

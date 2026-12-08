@@ -1,5 +1,7 @@
 # Testing and Validation
 
+> **December 7, 2026 update:** Version 0.4 (content baseline 0.3) remains a non-approved local prototype. Branch 06 adds reproducible candidate-state verification, not a school release. See [Content Pack Qualification](Content-Pack-Qualification). Dated evidence below retains its original scope.
+
 ## What can be verified locally
 
 The supplied project has repository-level tests that check manifest structure, course counts, prerequisite boundaries, derived-file consistency, teacher/learner separation, v11 workspaces, and representative state controls. The companion Ekole Core can verify that the content pack loads through its real interface.

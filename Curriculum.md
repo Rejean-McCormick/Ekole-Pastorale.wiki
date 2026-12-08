@@ -79,3 +79,38 @@ Change a course's canonical Kristal, rebuild its pinned state, run the projector
 ## Editorial status
 
 These are **detailed learning outlines**, not 99 hours of finished, independently reviewed lesson content. Assessment, historical attribution, theology, rights, and safeguarding all require completion before publication. See [Governance and Safeguarding](Governance-and-Safeguarding.md).
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Curriculum design; distinguish editorial validation from projection.
+
+### Curriculum détaillé (maquette non publiée)
+
+Les deux branches restent autonomes : aucun prérequis de l’une ne nécessite l’autre. Les parcours mixtes sont purement facultatifs.
+
+### Branche I — Message et tradition
+
+| Code | Cours | Durée | Prérequi(s) |
+|---|---|---:|---|
+| EPC-MSG-001 | Lire la Bible dans son contexte | 3 h | Aucun |
+| EPC-MSG-002 | Le pardon sans effacer la justice | 3 h | EPC-MSG-001 |
+| EPC-MSG-003 | Aimer son prochain, y compris l’étranger | 3 h | EPC-MSG-001 |
+| EPC-MSG-004 | Le partage et le choix des pauvres | 3 h | EPC-MSG-001 |
+| EPC-MSG-005 | Richesse, conversion et liberté intérieure | 3 h | EPC-MSG-001 |
+| EPC-MSG-006 | Jésus : artisans de paix et conflits de valeurs | 3 h | EPC-MSG-001 |
+| EPC-MSG-007 | Prière, silence et discernement | 3 h | EPC-MSG-001 |
+| EPC-MSG-008 | Paul : la charité comme critère | 3 h | EPC-MSG-001 |
+| EPC-MSG-009 | Saint Augustin : liberté, grâce et amour | 3 h | EPC-MSG-001 |
+| EPC-MSG-010 | Thomas d’Aquin : vertu et bien commun | 3 h | EPC-MSG-001 |
+| EPC-MSG-011 | Thérèse de Lisieux : la petite voie | 3 h | EPC-MSG-001 |
+| EPC-MSG-012 | François d’Assise : les vertus d’une vie | 3 h | EPC-MSG-001 |
+| EPC-MSG-013 | Catherine de Sienne : vérité et courage | 3 h | EPC-MSG-001 |
+| EPC-MSG-014 | François de Sales : douceur et accompagnement | 3 h | EPC-MSG-001 |
+| EPC-MSG-015 | Vincent de Paul : servir sans dominer | 3 h | EPC-MSG-001 |
+| EPC-MSG-016 | Marie de l’Incarnation : témoignage en Nouvelle-France | 3 h | EPC-MSG-001 |
+| EPC-MSG-017 | Doctrine sociale : solidarité et subsidiarité | 3 h | EPC-MSG-001 |
+| EPC-MSG-018 | Accompagner sans pression ni emprise | 3 h | EPC-MSG-001 |
+| EPC-MSG-019 | Liturgie et sacrements : gestes de l’Église | 3 h | EPC-MSG-001 |
+| EPC-MSG-020 | Projet pastoral : écoute, service et évaluation | 5 h | EPC-MSG-001, EPC-MSG-018, EPC-MSG-004 |
+
+Source du dépôt : `docs/CURRICULUM.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

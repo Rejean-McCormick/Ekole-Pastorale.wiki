@@ -1,5 +1,12 @@
 # Authoring and Projection
 
+## Snapshot contract reference
+
+[Contract shapes in the snapshot](Snapshot-Contract-Reference). Local content candidates, not approved school or ecclesial material.
+
+**Snapshot references:** `contracts/pastorale.temoin-native.schema.json`, `contracts/pastorale.unite-native.schema.json`.
+
+
 This page describes the conservative workflow for changing a course without creating a divergence between its canonical Kristal state and the Ekole projection.
 
 ## 1. Choose the source of truth

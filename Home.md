@@ -1,5 +1,10 @@
 # Ekole Pastorale Wiki
 
+> **December 7, 2026 snapshot update.** Version 0.4 (content baseline 0.3) remains a non-approved local prototype. Branch 06 adds reproducible candidate-state verification, not a school release.
+
+- [Content Pack Qualification](Content-Pack-Qualification)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
 Welcome to the **Ekole Pastorale** technical and editorial wiki.
 
 Ekole Pastorale is the Catholic pastoral education **content repository** loaded by the separate, religion-neutral **Ekole Core**. It holds 32 course Kristals, seven learning pathways, one stand-alone witness Kristal, and a derived Ekole content pack. Its documentation is in English; the current course material remains in Canadian French (`fr-CA`).

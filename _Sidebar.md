@@ -21,3 +21,10 @@
 - [Contributing](Contributing.md)
 - [Publish this Wiki](Publishing-the-GitHub-Wiki.md)
 - [Glossary](Glossary.md)
+
+**December 2026 updates**
+
+- [Content Pack Qualification](Content-Pack-Qualification)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+- [Contract shapes in the snapshot](Snapshot-Contract-Reference)

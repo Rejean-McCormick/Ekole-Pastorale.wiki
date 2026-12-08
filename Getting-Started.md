@@ -88,3 +88,24 @@ The teacher application uses its own local port. **Use the private URL displayed
 - A separate teacher view; editing remains disabled unless explicitly enabled.
 
 If loading fails, start with [Troubleshooting](Troubleshooting.md). For boundaries between the two repositories, read [Architecture](Architecture.md).
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Installation contract; verify locally.
+
+### Structure attendue
+
+Placez `ekole/` et `ecole-pastorale/` sous le même dossier parent. Ekole Core fourni découvre automatiquement `ecole-pastorale` si aucune autre école n'est présente; si `ekole-quebec/` est aussi présent, **choisissez le contenu explicitement**.
+
+### Commandes sûres
+
+```bash
+cd ecole-pastorale
+python3 ../ekole/launcher.py --contenu . --verifier
+./lancer.sh --verifier
+./lancer.sh
+```
+
+Windows : double-cliquer `LANCER_PASTORALE.bat` ou exécuter `LANCER_PASTORALE.bat --verifier` depuis un terminal. `LANCER.bat` n'est pas présent dans ce dépôt.
+
+Source du dépôt : `docs/INSTALLATION_REPO_FRERE.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

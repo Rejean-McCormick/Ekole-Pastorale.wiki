@@ -1,5 +1,23 @@
 # Architecture
 
+## Projection gates and editorial ownership (0.4)
+
+The 32 ARK-20 learning workspaces and one ARK-21 witness workspace are the canonical content candidates; the Core consumes the derived `ekole.content-pack/0.1`. The content repository does not fork the neutral engine. Branch membership is a typed KQ–KP–KQ assertion, not inferred from a label. Cross-branch mandatory prerequisites are rejected under the current curriculum rule.
+
+A rebuild must verify Framework v11 and logical state checks, local identity, graph, branch relation, modules, durations, rubrics, safeguards, prerequisites and v9 logical commitments. Editing `canon/domain/pedagogie/unite.json` requires a new reviewed revision and rebuild, not a correction in the projected HTML. ARK-20/21 extensions and their draft domain schemas are not universal Framework norms.
+
+The Catho bridge pins historical artifacts (38 Doctors and 138 references); it is documentary, not a resolved v11 migration. Teacher rubrics and internal safeguards must not leak into learner views. The learner prototype remains marked non-approved; theological, pedagogical, safeguarding and licensing review are distinct gates. See [Content Pack Qualification](Content-Pack-Qualification).
+
+### Snapshot code landmarks (static review)
+
+- `outils/projeter_ekole.py` — `read`, `put`, `require`, `within`
+- `outils/rebuild_local_candidates.py` — `locations`, `canonical_hashes`, `run`, `main`
+- `outils/auditer_catho.py` — `audit`
+- `tests/test_integration.py` — `TestsPastorale`
+- `tests/test_pastorale.py` — `PastoralTests`
+
+Owner documentation: `docs/DECISIONS_ARCHITECTURE.md`, `README.md`. Test files are present in the snapshot; their execution was not repeated for this wiki review.
+
 ## Design rule
 
 **Ekole Core is a standalone, neutral learning engine.** It must not contain Catholic-specific logic, saints, miracles, or local curriculum rules. The same Core can consume `ekole-quebec` or `ecole-pastorale` as separate content packs.

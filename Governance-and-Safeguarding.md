@@ -1,5 +1,7 @@
 # Governance and Safeguarding
 
+> **December 7, 2026 update:** Version 0.4 (content baseline 0.3) remains a non-approved local prototype. Branch 06 adds reproducible candidate-state verification, not a school release. See [Content Pack Qualification](Content-Pack-Qualification). Dated evidence below retains its original scope.
+
 This repository is Catholic in editorial identity but currently remains an **unapproved local educational prototype**. Technical generation and successful testing must not be presented as ecclesiastical approval.
 
 ## Independent reviews before release
