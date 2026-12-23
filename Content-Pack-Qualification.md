@@ -1,5 +1,9 @@
 # Content Pack Qualification
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The owner README identifies 32 course Kristals, seven learning pathways and one independent witness Kristal; the material is fr-CA and the documentation remains English. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 **December 7, 2026 snapshot review.** Version 0.4 (content baseline 0.3) remains a non-approved local prototype. Branch 06 adds reproducible candidate-state verification, not a school release.
 
 ## Rebuild, then verify

@@ -1,5 +1,9 @@
 # Testing and Validation
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The repository declares Framework 11.0.0-draft.3 for its content baseline; candidate ARK-20 and ARK-21 extensions remain distinct from normative adoption. Do not silently upgrade pins because another project uses draft.4. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 7, 2026 update:** Version 0.4 (content baseline 0.3) remains a non-approved local prototype. Branch 06 adds reproducible candidate-state verification, not a school release. See [Content Pack Qualification](Content-Pack-Qualification). Dated evidence below retains its original scope.
 
 ## What can be verified locally

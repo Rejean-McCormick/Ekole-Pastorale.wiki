@@ -1,5 +1,11 @@
 # Ekole Pastorale Wiki
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The content repository remains distinct from the neutral Ekole engine, with reproducible candidate content-pack checking rather than approval.
+>
+> **Version/scope: ** 0.4 (content baseline 0.3; local prototype). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **December 7, 2026 snapshot update.** Version 0.4 (content baseline 0.3) remains a non-approved local prototype. Branch 06 adds reproducible candidate-state verification, not a school release.
 
 - [Content Pack Qualification](Content-Pack-Qualification)
